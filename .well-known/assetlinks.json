@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.mila.dictionary",
+      "sha256_cert_fingerprints": [
+        "A4:69:E7:18:94:95:6C:D7:41:79:6B:AF:E4:4D:FB:ED:33:05:D9:08:CA:46:69:58:29:84:49:27:45:DD:62:10"
+      ]
+    }
+  }
+]
